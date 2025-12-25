@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/WAQARALI660](https://github.com/WAQARALI660)
 
-- 📫 How to reach me **wa5710092@gmail.com**
+- 📫 How to reach me **waqar.dev.codes@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1BHLmR9-ztHu2iODftjXHcMJo8rFb2hco/view?usp=drive_link](https://drive.google.com/file/d/1BHLmR9-ztHu2iODftjXHcMJo8rFb2hco/view?usp=drive_link)
 
